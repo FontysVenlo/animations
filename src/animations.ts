@@ -38,6 +38,15 @@ export const ANIMATIONS: readonly Animation[] = [
         icon: 'hierarchy',
     },
     {
+        id: 'streams',
+        title: 'Stream Visualiser',
+        name: 'Streams',
+        topic: 'Java · MOOC part 10: streams',
+        description:
+            'Follow the elements of a stream along a conveyor belt: one at a time through filter, map and the other operations, until the terminal operation has them. See why sorted has to wait for all of them.',
+        icon: 'stream',
+    },
+    {
         id: 'git-graph',
         title: 'Git Graph Visualiser',
         name: 'Git graph',

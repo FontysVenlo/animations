@@ -25,6 +25,7 @@ body:
       options:
         - HashMap
         - Inheritance
+        - Streams
         - Git graph
         - The index page
         - Not about an existing animation
