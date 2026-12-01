@@ -17,6 +17,7 @@
         | 'next-call'
         | 'shuffle'
         | 'hierarchy'
+        | 'stream'
         | 'git'
         | 'report'
         | 'code';
@@ -72,6 +73,9 @@
     {:else if name === 'hierarchy'}
         <rect x="8.5" y="3" width="7" height="5" rx="1" /><rect x="3" y="16" width="7" height="5" rx="1" /><rect x="14" y="16" width="7" height="5" rx="1" />
         <path d="M12 8v4M6.5 16v-4h11v4" />
+    {:else if name === 'stream'}
+        <path d="M3 16h18" /><circle cx="6" cy="19.5" r="1.5" /><circle cx="12" cy="19.5" r="1.5" /><circle cx="18" cy="19.5" r="1.5" />
+        <rect x="4" y="9" width="5" height="5" rx="1" /><rect x="14" y="9" width="5" height="5" rx="1" /><path d="M10.5 11.5h2" />
     {:else if name === 'git'}
         <circle cx="5" cy="12" r="2.5" /><circle cx="12" cy="5.5" r="2.5" /><circle cx="19" cy="12" r="2.5" /><circle cx="12" cy="18.5" r="2.5" />
         <path d="M6.8 10.2 10.2 7.3M13.8 7.3 17.2 10.2M6.8 13.8 10.2 16.7M13.8 16.7 17.2 13.8" />

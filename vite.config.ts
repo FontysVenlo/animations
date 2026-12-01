@@ -17,6 +17,7 @@ export default defineConfig({
                 index: page('index.html'),
                 hashmap: page('hashmap/index.html'),
                 inheritance: page('inheritance/index.html'),
+                streams: page('streams/index.html'),
                 'git-graph': page('git-graph/index.html'),
             },
         },

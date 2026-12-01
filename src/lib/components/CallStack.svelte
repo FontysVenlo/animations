@@ -9,13 +9,18 @@
     }: {
         step: BaseStep;
         previous: BaseStep | undefined;
-        /** The class a frame's method belongs to, e.g. HashMap. */
-        classOf: (frame: Frame) => string;
+        /** The class a frame's method belongs to, e.g. HashMap; none for a lambda. */
+        classOf: (frame: Frame) => string | undefined;
         /** Colour of a variable that refers to an object. */
         colourOf?: (v: Var) => string | undefined;
     } = $props();
 
     const frames = $derived([...step.frames].reverse());
+
+    const label = (frame: Frame) => {
+        const owner = classOf(frame);
+        return owner ? `${owner}.${frame.label}` : frame.label;
+    };
 
     /** Variables of the top frame that are new or changed since the previous step. */
     const changed = $derived.by(() => {
@@ -46,14 +51,14 @@
         <li class="frame" class:current={i === 0}>
             {#if i === 0}
                 <div class="head">
-                    <code class="call">{classOf(frame)}.{frame.label}</code>
+                    <code class="call">{label(frame)}</code>
                     <span class="line">line {frame.line}</span>
                 </div>
                 {@render vars(frame, true)}
             {:else}
                 <details>
                     <summary class="head">
-                        <code class="call">{classOf(frame)}.{frame.label}</code>
+                        <code class="call">{label(frame)}</code>
                         <span class="line">line {frame.line}</span>
                     </summary>
                     {@render vars(frame, false)}
