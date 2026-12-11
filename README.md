@@ -9,6 +9,7 @@ Step-by-step animations for programming lessons. Each one lets you step through 
 | [HashMap Visualiser](hashmap/) | Java, MOOC part 8: hash maps | When `hashCode` and `equals` are called, for seven `Book` implementations | [Open](https://fontysvenlo.github.io/animations/hashmap/) |
 | [Inheritance Visualiser](inheritance/) | Java, MOOC part 9: inheritance and interfaces | Which method is executed: what the compiler checks with the static type, and how Java finds the method from the dynamic type | [Open](https://fontysvenlo.github.io/animations/inheritance/) |
 | [Stream Visualiser](streams/) | Java, MOOC part 10: streams | How the elements of a stream go along a conveyor belt: one at a time through `filter`, `map` and the other operations, and why `sorted` waits for all of them | [Open](https://fontysvenlo.github.io/animations/streams/) |
+| [Exception Visualiser](exceptions/) | Java, MOOC part 11: exceptions | How an exception travels down the call stack: which methods end, which catch block catches it, and the stack trace when none does | [Open](https://fontysvenlo.github.io/animations/exceptions/) |
 | [Git Graph Visualiser](git-graph/) | Git: version control | A git session as a graph: commits are vertices, parents are edges, branches are labels | [Open](https://fontysvenlo.github.io/animations/git-graph/) |
 
 Each animation's README (the name in the table) says what it shows, gives links to useful steps, and explains how it works.
@@ -75,6 +76,7 @@ src/
   hashmap/        App, components, session, url, model/ (simulate, scenarios, tests)
   inheritance/    App, components, session, url, model/ (hierarchy, scenarios, simulate, tests)
   streams/        App, components, session, url, model/ (scenarios, simulate, links, tests)
+  exceptions/     App, components, session, url, model/ (program, scenarios, simulate, links, tests)
   git-graph/      App, components, session, url, model/ (history, graph, simulate, tests)
 code/<id>/        the code students see
 <id>/             each animation's page (index.html) and README
