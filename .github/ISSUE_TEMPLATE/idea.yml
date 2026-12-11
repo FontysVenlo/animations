@@ -26,6 +26,7 @@ body:
         - HashMap
         - Inheritance
         - Streams
+        - Exceptions
         - Git graph
         - The index page
         - Not about an existing animation

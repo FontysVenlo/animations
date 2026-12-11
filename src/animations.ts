@@ -47,6 +47,15 @@ export const ANIMATIONS: readonly Animation[] = [
         icon: 'stream',
     },
     {
+        id: 'exceptions',
+        title: 'Exception Visualiser',
+        name: 'Exceptions',
+        topic: 'Java · MOOC part 11: exceptions',
+        description:
+            'Follow an exception down the call stack: each method it leaves ends, until a catch block that fits catches it. If none does, the program stops and prints the stack trace.',
+        icon: 'exception',
+    },
+    {
         id: 'git-graph',
         title: 'Git Graph Visualiser',
         name: 'Git graph',
